@@ -1,5 +1,5 @@
-<h1 align="center">Hi 馃憢, I'm Sahil Gupta</h1>
-<h3 align="center">Frontend Developer 路 React.js 路 Next.js 路 TypeScript</h3>
+<h1 align="center">Hi &#x1F44B;, I'm Sahil Gupta</h1>
+<h3 align="center">Frontend Developer &middot; React.js &middot; Next.js &middot; TypeScript</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=3.5%2B+years+building+airline+web+apps+%40+SpiceJet;React.js+%7C+Next.js+%7C+TypeScript+%7C+Redux+Toolkit;Built+a+RAG+%22Chat+with+your+PDFs%22+app;Open+to+work+%E2%80%93+Immediate+joiner+%F0%9F%9A%80" alt="Typing intro" /></a>
@@ -14,17 +14,17 @@
 
 ---
 
-### 馃懆鈥嶐煉?About me
+### &#x1F468;&#x200D;&#x1F4BB; About me
 
-- 馃彚 **Software Engineer (Frontend) at SpiceJet**, Gurugram. I build **live airline platforms** used every day by airport and operations teams.
-- 鉁堬笍 Built **WebDCS** (check-in and departure control), the **Group Reservation System**, **Elite/VVIP Passenger Management**, **PNRGOV** (government EDIFACT reporting) and **Flight Route Visualization**.
-- 鈿?Improved app load time by **~25%** and cut manual booking errors by **~30%**.
-- 馃 Use **Claude Code** and **GitHub Copilot** every day to ship faster, and review and test everything AI writes.
-- 馃敪 Looking for **Frontend / React.js / Full Stack** roles (on-site, hybrid or remote, anywhere in India).
+- &#x1F3E2; **Software Engineer (Frontend) at SpiceJet**, Gurugram. I build **live airline platforms** used every day by airport and operations teams.
+- &#x2708;&#xFE0F; Built **WebDCS** (check-in and departure control), the **Group Reservation System**, **Elite/VVIP Passenger Management**, **PNRGOV** (government EDIFACT reporting) and **Flight Route Visualization**.
+- &#x26A1; Improved app load time by **~25%** and cut manual booking errors by **~30%**.
+- &#x1F916; Use **Claude Code** and **GitHub Copilot** every day to ship faster, and review and test everything AI writes.
+- &#x1F52D; Looking for **Frontend / React.js / Full Stack** roles (on-site, hybrid or remote, anywhere in India).
 
 ---
 
-### 馃洜锔?Tech stack
+### &#x1F6E0;&#xFE0F; Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,tailwind,bootstrap&perline=9" />
@@ -41,20 +41,20 @@
 
 ---
 
-### 猸?Featured project
+### &#x2B50; Featured project
 
 <table>
 <tr>
 <td>
 
-#### 馃搫 [Chat With Your Documents](https://github.com/SahilGupta03/virallens-chat-doc), a full-stack RAG app
+#### &#x1F4C4; [Chat With Your Documents](https://github.com/SahilGupta03/virallens-chat-doc), a full-stack RAG app
 
 Upload PDFs, ask questions and get answers with **clickable citations**. If the answer is not in your documents, it says so instead of guessing.
 
-- 馃攼 JWT auth with private documents for each user
-- 馃梻锔?Document versioning, so answers come from the latest version
-- 馃洝锔?Handling for prompt injection hidden inside uploaded files
-- 馃摌 Swagger API docs, and the whole stack starts with one `docker compose up`
+- &#x1F510; JWT auth with private documents for each user
+- &#x1F5C2;&#xFE0F; Document versioning, so answers come from the latest version
+- &#x1F6E1;&#xFE0F; Handling for prompt injection hidden inside uploaded files
+- &#x1F4D8; Swagger API docs, and the whole stack starts with one `docker compose up`
 
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -70,5 +70,5 @@ Upload PDFs, ask questions and get answers with **clickable citations**. If the 
 ---
 
 <p align="center">
-  馃摣 <b>Let's connect:</b> <a href="https://www.linkedin.com/in/sahil-gupta-169759190">LinkedIn</a> 路 <a href="mailto:sahil84330@gmail.com">sahil84330@gmail.com</a> 路 <a href="https://sahilgupta03.github.io/sahil_portfolio/">Portfolio</a>
+  &#x1F4EB; <b>Let's connect:</b> <a href="https://www.linkedin.com/in/sahil-gupta-169759190">LinkedIn</a> &middot; <a href="mailto:sahil84330@gmail.com">sahil84330@gmail.com</a> &middot; <a href="https://sahilgupta03.github.io/sahil_portfolio/">Portfolio</a>
 </p>
